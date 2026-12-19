@@ -2,7 +2,7 @@
 
 ![](https://komarev.com/ghpvc/?username=me-rahul-kumar&color=brightgreen)
 
-### ![N|Solid](https://img.icons8.com/metro/2x/administrator-male.png) About Me 
+### About Me 
  - :computer: Overall 7.10 years of experience in Quality Engineering.
  - 💻 Senior Quality Engineer
  - :book: A Learner 
